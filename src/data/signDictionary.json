@@ -1,0 +1,10 @@
+{
+  "สวัสดี": "https://example.com/sign_hello.mp4",
+  "ขอบคุณ": "sign_thankyou.mp4",
+  "ช่วยด้วย": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+  "ขอโทษ": "sign_sorry.mp4",
+  "ใช่": "sign_yes.mp4",
+  "ไม่": "sign_no.mp4",
+  "น้ำ": "sign_water.mp4",
+  "อาหาร": "sign_food.mp4"
+}
